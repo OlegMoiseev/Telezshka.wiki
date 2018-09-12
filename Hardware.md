@@ -5,6 +5,6 @@ List of used hardware:
 - Strain gauge modules
 - Potentiometers "ПТП-1" 6.3 kOhm
 - Optocouplers
-- Mosfets(**Clarify!**)
+- Mosfets (**Clarify!**)
 - Relays RTE24024
 - Brush motors (**Clarify!**)
