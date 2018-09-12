@@ -1,6 +1,8 @@
-Format of data, which user **send** to the platform:
+Format of data, which client **send** to the platform:
+
 - Command "To go":
 "0.0 0.0 0.0 ..." - byte string, 3 parameters consecutive for each wheel with one decimal digit.
+
 Parameters:
 1. Angle of rotation of the wheel in degrees (from -120 to 120 degrees, wheel home position - 0.0 degrees);
 2. Wheel rotation speed in millimeters per sec (from -200 to 200 mm/s, sign of speed means rotate direction: positive is forward, negative is backward);
@@ -9,10 +11,9 @@ Parameters:
 - Command "Stop":
 Not realized.
 
-Format of data, which user **receive** from platform:
+Format of data, which client **receive** from platform:
+- "done" - 4 bytes string, which client receive after travelling each wheel the required distance.
+- "0.00 ..." - byte string with forces from each strain gauge with two decimal digits.
+- "0.0 ..." - byte string with distances which every wheel have traveled at the moment of receiving stopping command.
 
-
-Формат принимаемых данных:
-“done” - байтовая 4х байтовая строка, принимается после проезда каждым колесом телеги заданного расстояния.
-(не реализовано) “0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00” - байтовая строка, 9 сил (с каждого тензодатчика) с двумя цифрами после запятой, подключенному клиенту спамятся этим данные с максимально возможной частотой.
-(не реализовано) “0.0 0.0 0.0” - байтовая строка, 3 расстояния с одной цифрой после запятой, которые проехали каждое из 3х колес на момент присылания команды остановки телеги.
+All parameters send and receive with "spaces" between them and without any line breaks at the end of strings.
