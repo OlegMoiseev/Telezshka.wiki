@@ -3,10 +3,10 @@ Format of data, which client **send** to the platform:
 - Command "To go":
 "0.0 0.0 0.0 ..." - byte string, 3 parameters consecutive for each wheel with one decimal digit.
 
-Parameters:
-1. Angle of rotation of the wheel in degrees (from -120 to 120 degrees, wheel home position - 0.0 degrees);
-2. Wheel rotation speed in millimeters per sec (from -200 to 200 mm/s, sign of speed means rotate direction: positive is forward, negative is backward);
-3. The distance the wheel must travel;
+  Parameters:
+  1. Angle of rotation of the wheel in degrees (from -120 to 120 degrees, wheel home position - 0.0 degrees);
+  2. Wheel rotation speed in millimeters per sec (from -200 to 200 mm/s, sign of speed means rotate direction: positive is forward, negative is backward);
+  3. The distance the wheel must travel;
 
 - Command "Stop":
 Not realized.
