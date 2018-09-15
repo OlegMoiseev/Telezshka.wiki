@@ -20,3 +20,7 @@ List of used hardware:
 |   5   | Gnd, Gnd, +5v |         Power        |
 |   6   |    2, 3, 4    | Rotation turn motors |
 |   7   |    5, 6, 7    | Rotation roll motors |
+
+Power:
+- 14v for motors;
+- 24v for relays;
