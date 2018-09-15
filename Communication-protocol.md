@@ -9,7 +9,7 @@ Format of data, which client **send** to the platform:
   3. The distance the wheel must travel;
 
 - Command "Stop":
-Not realized.
+Not implemented.
 
 Format of data, which client **receive** from platform:
 - "done" - 4 bytes string, which client receive after travelling each wheel the required distance.
