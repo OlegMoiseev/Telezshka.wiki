@@ -1,2 +1,3 @@
 Platform have 7 strain gauges: 2 at every side and 1 at the front. Max load at one sensor: 20 kg. If the platform encounters an obstacle, it stops when the specified force threshold is exceeded and waits for the obstacle to be removed, and then continues to move.
+
 Processing of information from sensors takes place on a separate controller Arduino Uno, because it takes a lot of time (100-500 milliseconds for all sensors or more). So, with that approach, this processing does not affect the operation of the main controller responsible for the motion, but the platform handles the collisions and stops the movement as quickly as possible.
