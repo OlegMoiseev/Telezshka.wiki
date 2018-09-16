@@ -9,7 +9,7 @@ List of used hardware:
 - Relays [RTE24024](https://www.alldatasheet.com/datasheet-pdf/pdf/90305/SIEMENS/RTE24024.html)
 - Brush motors ["ДПР-62-Н1-07А"](https://eandc.ru/catalog/detail.php?ID=20222)
 
-![](https://lh3.googleusercontent.com/52r17jxPGm0CddWUWTm3k4yf59OVP2XFF7Zis6yWONgTxgaybTofvwsdES7jJNeilygy79dHr5arjHkuhEAegCI4PLsPEFFz1cvYlP4JdDGb2CjDcfkHfzE84hwegQPJmwkI810NuJw6DpLea-QyTiLbf3D1WdIfZZgeZwm46vjmOkhaUMA-9t9BhnVTEWXyjXEfef_4hVRGx0S6SFop1nP8vN3j24UEaW_81s5hhFnBmqOfDp_0HtWd0NB7kM0x7rT4HeXlXwyRtIPu6Rsj8kEvITC-vYrLnYm3kGS2-Ke_ZTR7wrOb3HUvU_exHTEnqJB12V-hNAOdD0wsvS0uJxS7mouA3FesxqoSR69yykiBbH5cTVSVrr8ZswLyyqM-mxQeTIPUhmrEK3Jp5DHK-PW7U2oSchpqkTOe9vNHUbLk_5NVHJ-EPA4l5GRtVDk_DtX8bwoko_Q2mwnTrfG2p33OCUfDmrhK6ndpa4AfUYR28GkBCvEcHN4kutFTiw9c3GlbFFI8nV_s-mpDUyDBZmWmKcHct5k5z4Do3mVAoDfX7s0svtJOCQne-rb6ffRHZOQ4VqtvWCxNAqndAtBQGVu2cJO7cwG_M_1vH_-sRRx4RgH4eZl-u1a3pNXECmNc=w1119-h643-no)
+![](https://lh3.googleusercontent.com/n4siJ1rgjjqTRfSRL8XF3XvuI63Tdhjm5f4jjbPq8crUIIdgWxJIrpJuCh7oY-dg3Uc0DEfEk2v30ex_zuXoOM92nSzS794Jo5q8xOEYpxznvCWZIusCZ_3-W7JlJV9XHAxCvOholSae37zsPXUHX7juYUwNc0nlxwWEu8Tkz0Eau314FLq7h2wQTRnhP-h0t-QM3MvoICUHPmaqVwEFG3xo4dWdv1nzEIQP55kfvlVIwhmjRzUz8G7pkWHXnukMf-IbYhacAbeZ5kKQY7xYz-FqO5XI7QSc9REI8t5iX5Z6XFtiE-L6pn3KEGgq4HgCeRhsRIKgFhZOYpECezwVxUtYzjoim9j5-ZiHouLvTeTnqYzEcG7AHRIQVOjlJQ5uCJiMrcCBfv_t6c_RP86HZxrXjfldKyQ7x8U7E510oAud78r2bqjf8BprsY7JJdLKdzWZ59NkSQ0KjfwHSRBeMyyXMJOEdyoPUEReVFtrE1teLiDtBg0GAHomgWWwEfytSqXmgjU8Emdbvcb--RQopejj5e0ihQucVh0T6iNmAYEsuOjaRYJ2sl3Ta40m962sY7dN3l6MB8sP170nlr-H1jD9VUc3lFE=s1119-w1119-h643-no)
 
 | Block |      Pins     |      Appointment     |
 |:-----:|:-------------:|:--------------------:|
