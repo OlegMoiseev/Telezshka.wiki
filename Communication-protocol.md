@@ -22,4 +22,6 @@ Examples of command:
 - "0.0 0.0 0.0 -30.0 200.0 500.0 90.0 200.0 500.0"  - stand wheels with angles 30.0, -30.0, 90.0 and spin two wheels at distances 500.0 mm with speeds 200.0 mm/s;
 
 Scheme of numbering of motors (inside) and strain gauges (outside):
-![](https://lh3.googleusercontent.com/kP8KGY6nlxq94EEdGycFd5jmBiwLT8Ym9KnklcAKbSFM0NetDBouMCZO1si2p7X_4DUyxgZ1UATQClKlkdViq18DcZGRurFX9rwOPIb447zZE9rxAdPO57KFeIZNYACg7aupuKrwCj-sfChQ3NLfcYnE5aiiqQ_fLd-wUwlTdVG2Myz-HA7Xm2nBLEHVu-sDMRNTUlHZOxVSuYlakyGF6UMsBsvaXA3_IanR2j3OQ40ED2tay-uF4ggNnqVCg5Ny1WFDG22k247b9sa3Ld6gDjMAxtMvp_TprqG91Lra2NC3LLXjAeTQBQdA3WT2KeDELAPSRox6Ome6dWhI4FviVAKSnCGtngoswcC_nBIJrRnYyXMXtVFYiwWtKc0e390yrMnMKT8xa5ML6-MDRqR7U_Vv2-DY20DvAgMg0Mllg6eonaowWuKwXo9UJvlCDe9LSTAaPDOikKgTiElbXRruFUelQ1vLpd4yzC8MB1G9IKyXKY2ToWNkcgNTcWZhraEz3ThTnHxhnOYUXrdf4cOCl2LB4wSD0eEO_x1tjzySAJooF50YJcWo9-aH_xlkp-NL5zbpnuLPRgkVswrpUPtfYQo5SPGQcfE=s916-w916-h908-no)
+
+![](https://pp.userapi.com/c845216/v845216454/f564e/W7QAeqFcju8.jpg)
+
