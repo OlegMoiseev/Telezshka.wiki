@@ -4,6 +4,8 @@ There you can find driver for three-wheel platform. Available functionality is c
 
 You can read more about communication with "Telezshka" [here](https://github.com/OlegMoiseev/Telezshka/wiki/Communication-protocol).
 
+You can read class description [here](https://github.com/OlegMoiseev/Telezshka/wiki/%D0%A1lass-description)
+
 You can learn information about [hardware](https://github.com/OlegMoiseev/Telezshka/wiki/Hardware).
 
 Also, more info about [strain gauges](https://github.com/OlegMoiseev/Telezshka/wiki/Strain-gauges).
