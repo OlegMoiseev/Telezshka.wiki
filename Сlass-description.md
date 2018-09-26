@@ -12,6 +12,7 @@ This class allows us to know distance and speed for every wheel. It has only one
 - _resetOdometer()_ - zeroes the distance traveled
 - _updateDistance()_ - increase distance value
 - _getDistance()_ - returning current distance
+
 Also we overloaded equality operator for **Odometer**.
 
 **Motor**
@@ -36,6 +37,7 @@ One of the most important components of the wheel. **AngleMotor** inherits from 
 - _setAngle()_ - that method allow us to chose the angle what we need.
 - _isAngleReached()_ - it checking if we are on right angle.
 - _getAngleNow()_ - returning current angle from **Potentiometer**
+
 So we can set and stand on angle what we need. Also we can get current angle and check if **Potentiometer** has reached the right angle(in some epsilon location). We overloaded equality operator for **AngleMotor**.
 
 **SpeedMotor**
@@ -44,6 +46,7 @@ Another important component of the wheel. **SpeedMotor** inherits from **Motor**
 - _standSpeed()_ - accelerates the motor to the required speed
 - _setSpd()_ - we can set speed what we need
 - _stopMove()_ - stop motor moving
+
 So we can set and stand the required speed. Also we can stop moving **SpeedMotor**. **SpeedMotor** has overloaded equality operator.
 
 **Wheel**
@@ -55,6 +58,7 @@ It has **Odometer**, **Angle and Speed Motors** and variable for required distan
 - _isTurnReached()_ - we can check when our wheel stand on the setted angle
 - _isDistReached()_ - we can check like with angle when wheel reached needed distance
 - _deltaDistance()_ - returns the remaining path
+
 So we can set for wheel angle, speed, distance. **Wheel** can return current position. We can check if wheel reached required position (for angle and speed diffrent methods). Wheel can begin to move to the selected parameters. We can get the remaining path. We overloaded equality operator for **Wheel**.
 
 **Telezshka**
@@ -65,4 +69,5 @@ So we can set for wheel angle, speed, distance. **Wheel** can return current pos
 - _stopMove()_ - this stops all movements
 - _telezshkaCurrentPosition()_ - also we can know current position
 - _isReachedDistance()_ - return true if **Telezshka** reached needed distance
+
 So we can set the position for **Telezshka**. **Telezshka** can move to required position and stop moving, also it can return current position. We can check if **Telezshka** reached required position. We overloaded equality operator for **Telezshka**.
